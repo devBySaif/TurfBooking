@@ -1,0 +1,10 @@
+# Visual Studio local workspace/cache
+.vs/
+
+# Build outputs (including nested class-library projects)
+**/bin/
+**/obj/
+
+# User-specific Visual Studio settings
+*.user
+*.suo

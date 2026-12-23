@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TurfBooking.BLL/TurfBooking.BLL.csproj" />
+  <Project Path="TurfBooking.csproj" />
+  <Project Path="TurfBooking.DAL/TurfBooking.DAL.csproj" />
+</Solution>
